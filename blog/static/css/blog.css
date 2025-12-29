@@ -1,41 +1,45 @@
-/* Global */
+/* Warna latar belakang halaman */
 body {
-    font-family: 'Inter', sans-serif;
-    background-color: #ffffff;
+    background-color: #ffe6f0; /* pink muda */
+    color: #660033; /* pink gelap untuk teks */
+    font-family: Arial, sans-serif;
 }
 
 /* Header */
-.page-header {
-    background-color: #0d6efd;
-    padding: 20px 40px;
-    margin-bottom: 40px;
-}
-
-.page-header h1,
-.page-header h1 a {
-    color: #ffffff;
-    font-family: 'Lobster', cursive;
-    text-decoration: none;
-}
-
-/* Menu */
-.top-menu {
-    color: #ffffff;
-    float: right;
-    font-size: 20px;
-    margin-left: 20px;
+header {
+    background-color: #ff66b2; /* pink cerah */
+    color: white;
+    padding: 20px;
+    text-align: center;
 }
 
 /* Footer */
-.footer {
-    background-color: #0d6efd;
-    color: #ffffff;
+footer {
+    background-color: #cc0066; /* pink tua */
+    color: white;
     text-align: center;
-    padding: 20px;
-    margin-top: 60px;
+    padding: 10px 0;
 }
 
-/* Content */
-.post {
-    margin-bottom: 60px;
+/* Tombol */
+button, .btn {
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover, .btn:hover {
+    background-color: #cc0066;
+}
+
+/* Link */
+a {
+    color: #ff3399;
+}
+
+a:hover {
+    color: #990033;
 }
